@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scenario>
+    <flags>
+        <sizesAreInBit/>
+    </flags>
+    <files>
+        <algorithm url="/dropblock-pisdf/Algo/R32_C100_G5_FUSED_P.pi"/>
+        <architecture url="/dropblock-pisdf/Archi/2CoresX86.slam"/>
+        <codegenDirectory url="/dropblock-pisdf/Code/generated/"/>
+    </files>
+    <constraints excelUrl="">
+        <constraintGroup>
+            <operator name="Core0"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2/conv2d_bias_add_relu"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/AVGPOOL2D_0"/>
+            <task name="R32_C100_G5_FUSED_P/AVGPOOL2D_0/avgpool2d"/>
+            <task name="R32_C100_G5_FUSED_P/CONCAT_0"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4/conv2d_bias_add_relu"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/AVGPOOL2D_1"/>
+            <task name="R32_C100_G5_FUSED_P/AVGPOOL2D_1/avgpool2d"/>
+            <task name="R32_C100_G5_FUSED_P/CONCAT_1"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6/conv2d_bias_add_relu"/>
+            <task name="R32_C100_G5_FUSED_P/GLOBAL_AVGPOOL_0"/>
+            <task name="R32_C100_G5_FUSED_P/FLATTEN_0"/>
+            <task name="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0"/>
+            <task name="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0/gemm_sigmoid"/>
+            <task name="R32_C100_G5_FUSED_P/LOAD_INPUT_0"/>
+            <task name="R32_C100_G5_FUSED_P/LOAD_WEIGHTS_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_0/avgpool2d"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONCAT_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_1"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_1/avgpool2d"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONCAT_1"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/GLOBAL_AVGPOOL_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/FLATTEN_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/GEMM_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/GEMM_0/gemm"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/OUTPUT_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/SPLIT_WEIGHTS_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/policyNetwork"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core1"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2/conv2d_bias_add_relu"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/AVGPOOL2D_0"/>
+            <task name="R32_C100_G5_FUSED_P/AVGPOOL2D_0/avgpool2d"/>
+            <task name="R32_C100_G5_FUSED_P/CONCAT_0"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4/conv2d_bias_add_relu"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/AVGPOOL2D_1"/>
+            <task name="R32_C100_G5_FUSED_P/AVGPOOL2D_1/avgpool2d"/>
+            <task name="R32_C100_G5_FUSED_P/CONCAT_1"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6"/>
+            <task name="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6/conv2d_bias_add_relu"/>
+            <task name="R32_C100_G5_FUSED_P/GLOBAL_AVGPOOL_0"/>
+            <task name="R32_C100_G5_FUSED_P/FLATTEN_0"/>
+            <task name="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0"/>
+            <task name="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0/gemm_sigmoid"/>
+            <task name="R32_C100_G5_FUSED_P/LOAD_INPUT_0"/>
+            <task name="R32_C100_G5_FUSED_P/LOAD_WEIGHTS_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_0/avgpool2d"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONCAT_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_1"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_1/avgpool2d"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONCAT_1"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29/conv2d_bias_relu"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30/conv2d_bias_add_relu_skip"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/GLOBAL_AVGPOOL_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/FLATTEN_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/GEMM_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/GEMM_0/gemm"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/OUTPUT_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/SPLIT_WEIGHTS_0"/>
+            <task name="R32_C100_G5_FUSED_P/backbone/policyNetwork"/>
+        </constraintGroup>
+    </constraints>
+    <timings excelUrl="">
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_0/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_1/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_2/conv2d_bias_add_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_3/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/AVGPOOL2D_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/AVGPOOL2D_0/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/AVGPOOL2D_0/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/AVGPOOL2D_0/avgpool2d"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONCAT_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_4/conv2d_bias_add_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_5/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/AVGPOOL2D_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/AVGPOOL2D_1/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/AVGPOOL2D_1/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/AVGPOOL2D_1/avgpool2d"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONCAT_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/CONV2D_BIAS_RELU_6/conv2d_bias_add_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/GLOBAL_AVGPOOL_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/FLATTEN_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/GEMM_SIGMOID_0/gemm_sigmoid"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/LOAD_INPUT_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/SPLIT_WEIGHTS_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/LOAD_WEIGHTS_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/BROADCAST_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/BROADCAST_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/BROADCAST_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/BroadcastInPut"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_0/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_1/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_2/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_3/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_4/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_5/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_6/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_7/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_8/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_9/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_10/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_11/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_0/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_0/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_0/avgpool2d"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONCAT_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_12/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_13/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_14/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_15/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_16/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_17/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_18/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_19/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_20/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_21/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_1/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_1/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/AVGPOOL2D_1/avgpool2d"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONCAT_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_22/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_23/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_24/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_25/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_26/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_27/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_28/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_29/conv2d_bias_relu"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30/input_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/CONV2D_BIAS_RELU_30/conv2d_bias_add_relu_skip"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/GLOBAL_AVGPOOL_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/FLATTEN_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/GEMM_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/GEMM_0/input_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/GEMM_0/input_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/GEMM_0/input_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/GEMM_0/output_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/GEMM_0/gemm"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/OUTPUT_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/SPLIT_WEIGHTS_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_0"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_1"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_3"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_4"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_5"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_6"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_7"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_8"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_9"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_10"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_11"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_12"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_13"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/BROADCAST_14"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/policyNetwork"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/input"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="R32_C100_G5_FUSED_P/backbone/keep_i"/>
+    </timings>
+    <simuParams>
+        <mainCore>Core0</mainCore>
+        <mainComNode>shared_mem</mainComNode>
+        <averageDataSize>1000</averageDataSize>
+        <dataTypes>
+            <dataType name="float" size="32"/>
+        </dataTypes>
+        <specialVertexOperators>
+            <specialVertexOperator path="Core0"/>
+            <specialVertexOperator path="Core1"/>
+        </specialVertexOperators>
+    </simuParams>
+    <parameterValues/>
+    <papifyConfigs xmlUrl=""/>
+    <energyConfigs xmlUrl="">
+        <performanceObjective objectiveEPS="0.0"/>
+        <peActorsEnergy/>
+    </energyConfigs>
+</scenario>

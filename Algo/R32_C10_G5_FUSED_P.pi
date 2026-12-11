@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+    <graph edgedefault="directed">
+        <data key="name">R32_C10_G5_FUSED_P</data>
+        <node expr="16" id="depthOutput_16" kind="param"/>
+        <node expr="3" id="depthInput_3" kind="param"/>
+        <node expr="3" id="sizeKernelHeight_3" kind="param"/>
+        <node expr="3" id="sizeKernelWidth_3" kind="param"/>
+        <node expr="1" id="strideHeight_1" kind="param"/>
+        <node expr="1" id="strideWidth_1" kind="param"/>
+        <node expr="1" id="dilationHeight_1" kind="param"/>
+        <node expr="1" id="dilationWidth_1" kind="param"/>
+        <node expr="32" id="inputHeight_32" kind="param"/>
+        <node expr="32" id="inputWidth_32" kind="param"/>
+        <node expr="1" id="padTop_1" kind="param"/>
+        <node expr="1" id="padLeft_1" kind="param"/>
+        <node expr="1" id="padBottom_1" kind="param"/>
+        <node expr="1" id="padRight_1" kind="param"/>
+        <node expr="32" id="outputHeight_32" kind="param"/>
+        <node expr="32" id="outputWidth_32" kind="param"/>
+        <node expr="16" id="depthInput_16" kind="param"/>
+        <node expr="32" id="depthOutput_32" kind="param"/>
+        <node expr="2" id="strideHeight_2" kind="param"/>
+        <node expr="2" id="strideWidth_2" kind="param"/>
+        <node expr="16" id="outputHeight_16" kind="param"/>
+        <node expr="16" id="outputWidth_16" kind="param"/>
+        <node expr="2" id="poolHeight_2" kind="param"/>
+        <node expr="2" id="poolWidth_2" kind="param"/>
+        <node expr="0" id="padTop_0" kind="param"/>
+        <node expr="0" id="padLeft_0" kind="param"/>
+        <node expr="0" id="padBottom_0" kind="param"/>
+        <node expr="0" id="padRight_0" kind="param"/>
+        <node expr="1" id="countIncludePad_1" kind="param"/>
+        <node expr="4096" id="size1_4096" kind="param"/>
+        <node expr="4096" id="size2_4096" kind="param"/>
+        <node expr="32" id="depthInput_32" kind="param"/>
+        <node expr="16" id="inputHeight_16" kind="param"/>
+        <node expr="16" id="inputWidth_16" kind="param"/>
+        <node expr="64" id="depthOutput_64" kind="param"/>
+        <node expr="8" id="outputHeight_8" kind="param"/>
+        <node expr="8" id="outputWidth_8" kind="param"/>
+        <node expr="2048" id="size1_2048" kind="param"/>
+        <node expr="2048" id="size2_2048" kind="param"/>
+        <node expr="64" id="depthInput_64" kind="param"/>
+        <node expr="8" id="inputHeight_8" kind="param"/>
+        <node expr="8" id="inputWidth_8" kind="param"/>
+        <node expr="64" id="depth_64" kind="param"/>
+        <node expr="64" id="spatialSize_64" kind="param"/>
+        <node expr="64" id="inputSize_64" kind="param"/>
+        <node expr="64" id="outputSize_64" kind="param"/>
+        <node expr="1" id="M_1" kind="param"/>
+        <node expr="64" id="K_64" kind="param"/>
+        <node expr="0" id="transA_0" kind="param"/>
+        <node expr="1" id="alpha_1" kind="param"/>
+        <node expr="15" id="N_15" kind="param"/>
+        <node expr="0" id="transB_0" kind="param"/>
+        <node expr="1" id="beta_1" kind="param"/>
+        <node expr="15" id="sizeC_15" kind="param"/>
+        <node expr="3072" id="InputSize_3072" kind="param"/>
+        <node expr="15" id="OutputSize_15" kind="param"/>
+        <node expr="81519" id="sizeWeights_FLOAT_81519" kind="param"/>
+        <node expr="0" id="offset_0" kind="param"/>
+        <node expr="326076" id="size_326076" kind="param"/>
+        <node expr="1" id="TargetParallelism" kind="param"/>
+        <node expr="16 / (max(max(max(max(1, 2*floor(min(TargetParallelism,2)/2)), 4*floor(min(TargetParallelism,4)/4)), 8*floor(min(TargetParallelism,8)/8)), 16*floor(min(TargetParallelism,16)/16)))" id="grain_ch_16" kind="param"/>
+        <node expr="32 / (max(max(max(max(max(1, 2*floor(min(TargetParallelism,2)/2)), 4*floor(min(TargetParallelism,4)/4)), 8*floor(min(TargetParallelism,8)/8)), 16*floor(min(TargetParallelism,16)/16)), 32*floor(min(TargetParallelism,32)/32)))" id="grain_ch_32" kind="param"/>
+        <node expr="64 / (max(max(max(max(max(max(1, 2*floor(min(TargetParallelism,2)/2)), 4*floor(min(TargetParallelism,4)/4)), 8*floor(min(TargetParallelism,8)/8)), 16*floor(min(TargetParallelism,16)/16)), 32*floor(min(TargetParallelism,32)/32)), 64*floor(min(TargetParallelism,64)/64)))" id="grain_ch_64" kind="param"/>
+        <node expr="1 / (1)" id="grain_1" kind="param"/>
+        <node id="CONV2D_BIAS_RELU_0" kind="actor">
+            <data key="graph_desc">Algo/conv2d_bias_relu.pi</data>
+            <port kind="cfg_input" name="depthOutput"/>
+            <port kind="cfg_input" name="depthInput"/>
+            <port kind="cfg_input" name="sizeKernelHeight"/>
+            <port kind="cfg_input" name="sizeKernelWidth"/>
+            <port kind="cfg_input" name="strideHeight"/>
+            <port kind="cfg_input" name="strideWidth"/>
+            <port kind="cfg_input" name="dilationHeight"/>
+            <port kind="cfg_input" name="dilationWidth"/>
+            <port kind="cfg_input" name="inputHeight"/>
+            <port kind="cfg_input" name="inputWidth"/>
+            <port kind="cfg_input" name="padTop"/>
+            <port kind="cfg_input" name="padLeft"/>
+            <port kind="cfg_input" name="padBottom"/>
+            <port kind="cfg_input" name="padRight"/>
+            <port kind="cfg_input" name="outputHeight"/>
+            <port kind="cfg_input" name="outputWidth"/>
+            <port kind="cfg_input" name="grain_ch"/>
+            <port annotation="NONE" expr="3072" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="432" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="16" kind="input" name="input_2"/>
+            <port annotation="NONE" expr="16384" kind="output" name="output_0"/>
+        </node>
+        <node id="CONV2D_BIAS_RELU_1" kind="actor">
+            <data key="graph_desc">Algo/conv2d_bias_relu.pi</data>
+            <port kind="cfg_input" name="depthOutput"/>
+            <port kind="cfg_input" name="depthInput"/>
+            <port kind="cfg_input" name="sizeKernelHeight"/>
+            <port kind="cfg_input" name="sizeKernelWidth"/>
+            <port kind="cfg_input" name="strideHeight"/>
+            <port kind="cfg_input" name="strideWidth"/>
+            <port kind="cfg_input" name="dilationHeight"/>
+            <port kind="cfg_input" name="dilationWidth"/>
+            <port kind="cfg_input" name="inputHeight"/>
+            <port kind="cfg_input" name="inputWidth"/>
+            <port kind="cfg_input" name="padTop"/>
+            <port kind="cfg_input" name="padLeft"/>
+            <port kind="cfg_input" name="padBottom"/>
+            <port kind="cfg_input" name="padRight"/>
+            <port kind="cfg_input" name="outputHeight"/>
+            <port kind="cfg_input" name="outputWidth"/>
+            <port kind="cfg_input" name="grain_ch"/>
+            <port annotation="NONE" expr="16384" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="2304" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="16" kind="input" name="input_2"/>
+            <port annotation="NONE" expr="16384" kind="output" name="output_0"/>
+        </node>
+        <node id="CONV2D_BIAS_RELU_2" kind="actor">
+            <data key="graph_desc">Algo/conv2d_bias_add_relu.pi</data>
+            <port kind="cfg_input" name="depthOutput"/>
+            <port kind="cfg_input" name="depthInput"/>
+            <port kind="cfg_input" name="sizeKernelHeight"/>
+            <port kind="cfg_input" name="sizeKernelWidth"/>
+            <port kind="cfg_input" name="strideHeight"/>
+            <port kind="cfg_input" name="strideWidth"/>
+            <port kind="cfg_input" name="dilationHeight"/>
+            <port kind="cfg_input" name="dilationWidth"/>
+            <port kind="cfg_input" name="inputHeight"/>
+            <port kind="cfg_input" name="inputWidth"/>
+            <port kind="cfg_input" name="padTop"/>
+            <port kind="cfg_input" name="padLeft"/>
+            <port kind="cfg_input" name="padBottom"/>
+            <port kind="cfg_input" name="padRight"/>
+            <port kind="cfg_input" name="outputHeight"/>
+            <port kind="cfg_input" name="outputWidth"/>
+            <port kind="cfg_input" name="grain_ch"/>
+            <port annotation="NONE" expr="16384" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="16384" kind="input" name="input_3"/>
+            <port annotation="NONE" expr="2304" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="16" kind="input" name="input_2"/>
+            <port annotation="NONE" expr="16384" kind="output" name="output_0"/>
+        </node>
+        <node id="CONV2D_BIAS_RELU_3" kind="actor">
+            <data key="graph_desc">Algo/conv2d_bias_relu.pi</data>
+            <port kind="cfg_input" name="depthOutput"/>
+            <port kind="cfg_input" name="depthInput"/>
+            <port kind="cfg_input" name="sizeKernelHeight"/>
+            <port kind="cfg_input" name="sizeKernelWidth"/>
+            <port kind="cfg_input" name="strideHeight"/>
+            <port kind="cfg_input" name="strideWidth"/>
+            <port kind="cfg_input" name="dilationHeight"/>
+            <port kind="cfg_input" name="dilationWidth"/>
+            <port kind="cfg_input" name="inputHeight"/>
+            <port kind="cfg_input" name="inputWidth"/>
+            <port kind="cfg_input" name="padTop"/>
+            <port kind="cfg_input" name="padLeft"/>
+            <port kind="cfg_input" name="padBottom"/>
+            <port kind="cfg_input" name="padRight"/>
+            <port kind="cfg_input" name="outputHeight"/>
+            <port kind="cfg_input" name="outputWidth"/>
+            <port kind="cfg_input" name="grain_ch"/>
+            <port annotation="NONE" expr="16384" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="4608" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="32" kind="input" name="input_2"/>
+            <port annotation="NONE" expr="8192" kind="output" name="output_0"/>
+        </node>
+        <node id="AVGPOOL2D_0" kind="actor">
+            <data key="graph_desc">Algo/avgpool2d.pi</data>
+            <port kind="cfg_input" name="depthInput"/>
+            <port kind="cfg_input" name="inputHeight"/>
+            <port kind="cfg_input" name="inputWidth"/>
+            <port kind="cfg_input" name="poolHeight"/>
+            <port kind="cfg_input" name="poolWidth"/>
+            <port kind="cfg_input" name="strideHeight"/>
+            <port kind="cfg_input" name="strideWidth"/>
+            <port kind="cfg_input" name="padTop"/>
+            <port kind="cfg_input" name="padLeft"/>
+            <port kind="cfg_input" name="padBottom"/>
+            <port kind="cfg_input" name="padRight"/>
+            <port kind="cfg_input" name="outputHeight"/>
+            <port kind="cfg_input" name="outputWidth"/>
+            <port kind="cfg_input" name="countIncludePad"/>
+            <port kind="cfg_input" name="grain_ch"/>
+            <port annotation="NONE" expr="16384" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="4096" kind="output" name="output_0"/>
+        </node>
+        <node id="CONCAT_0" kind="actor">
+            <data key="graph_desc">Code/include/oneDNN/R32_C10_G5_FUSED_P_actors.h</data>
+            <loop name="concat">
+                <param direction="IN" isConfig="true" name="size1" type="int"/>
+                <param direction="IN" isConfig="true" name="size2" type="int"/>
+                <param direction="IN" isConfig="false" name="input_0" type="float"/>
+                <param direction="IN" isConfig="false" name="input_1" type="float"/>
+                <param direction="OUT" isConfig="false" name="output_0" type="float"/>
+            </loop>
+            <port kind="cfg_input" name="size1"/>
+            <port kind="cfg_input" name="size2"/>
+            <port annotation="NONE" expr="4096" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="4096" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="8192" kind="output" name="output_0"/>
+        </node>
+        <node id="CONV2D_BIAS_RELU_4" kind="actor">
+            <data key="graph_desc">Algo/conv2d_bias_add_relu.pi</data>
+            <port kind="cfg_input" name="depthOutput"/>
+            <port kind="cfg_input" name="depthInput"/>
+            <port kind="cfg_input" name="sizeKernelHeight"/>
+            <port kind="cfg_input" name="sizeKernelWidth"/>
+            <port kind="cfg_input" name="strideHeight"/>
+            <port kind="cfg_input" name="strideWidth"/>
+            <port kind="cfg_input" name="dilationHeight"/>
+            <port kind="cfg_input" name="dilationWidth"/>
+            <port kind="cfg_input" name="inputHeight"/>
+            <port kind="cfg_input" name="inputWidth"/>
+            <port kind="cfg_input" name="padTop"/>
+            <port kind="cfg_input" name="padLeft"/>
+            <port kind="cfg_input" name="padBottom"/>
+            <port kind="cfg_input" name="padRight"/>
+            <port kind="cfg_input" name="outputHeight"/>
+            <port kind="cfg_input" name="outputWidth"/>
+            <port kind="cfg_input" name="grain_ch"/>
+            <port annotation="NONE" expr="8192" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="8192" kind="input" name="input_3"/>
+            <port annotation="NONE" expr="9216" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="32" kind="input" name="input_2"/>
+            <port annotation="NONE" expr="8192" kind="output" name="output_0"/>
+        </node>
+        <node id="CONV2D_BIAS_RELU_5" kind="actor">
+            <data key="graph_desc">Algo/conv2d_bias_relu.pi</data>
+            <port kind="cfg_input" name="depthOutput"/>
+            <port kind="cfg_input" name="depthInput"/>
+            <port kind="cfg_input" name="sizeKernelHeight"/>
+            <port kind="cfg_input" name="sizeKernelWidth"/>
+            <port kind="cfg_input" name="strideHeight"/>
+            <port kind="cfg_input" name="strideWidth"/>
+            <port kind="cfg_input" name="dilationHeight"/>
+            <port kind="cfg_input" name="dilationWidth"/>
+            <port kind="cfg_input" name="inputHeight"/>
+            <port kind="cfg_input" name="inputWidth"/>
+            <port kind="cfg_input" name="padTop"/>
+            <port kind="cfg_input" name="padLeft"/>
+            <port kind="cfg_input" name="padBottom"/>
+            <port kind="cfg_input" name="padRight"/>
+            <port kind="cfg_input" name="outputHeight"/>
+            <port kind="cfg_input" name="outputWidth"/>
+            <port kind="cfg_input" name="grain_ch"/>
+            <port annotation="NONE" expr="8192" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="18432" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="64" kind="input" name="input_2"/>
+            <port annotation="NONE" expr="4096" kind="output" name="output_0"/>
+        </node>
+        <node id="AVGPOOL2D_1" kind="actor">
+            <data key="graph_desc">Algo/avgpool2d.pi</data>
+            <port kind="cfg_input" name="depthInput"/>
+            <port kind="cfg_input" name="inputHeight"/>
+            <port kind="cfg_input" name="inputWidth"/>
+            <port kind="cfg_input" name="poolHeight"/>
+            <port kind="cfg_input" name="poolWidth"/>
+            <port kind="cfg_input" name="strideHeight"/>
+            <port kind="cfg_input" name="strideWidth"/>
+            <port kind="cfg_input" name="padTop"/>
+            <port kind="cfg_input" name="padLeft"/>
+            <port kind="cfg_input" name="padBottom"/>
+            <port kind="cfg_input" name="padRight"/>
+            <port kind="cfg_input" name="outputHeight"/>
+            <port kind="cfg_input" name="outputWidth"/>
+            <port kind="cfg_input" name="countIncludePad"/>
+            <port kind="cfg_input" name="grain_ch"/>
+            <port annotation="NONE" expr="8192" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="2048" kind="output" name="output_0"/>
+        </node>
+        <node id="CONCAT_1" kind="actor">
+            <data key="graph_desc">Code/include/oneDNN/R32_C10_G5_FUSED_P_actors.h</data>
+            <loop name="concat">
+                <param direction="IN" isConfig="true" name="size1" type="int"/>
+                <param direction="IN" isConfig="true" name="size2" type="int"/>
+                <param direction="IN" isConfig="false" name="input_0" type="float"/>
+                <param direction="IN" isConfig="false" name="input_1" type="float"/>
+                <param direction="OUT" isConfig="false" name="output_0" type="float"/>
+            </loop>
+            <port kind="cfg_input" name="size1"/>
+            <port kind="cfg_input" name="size2"/>
+            <port annotation="NONE" expr="2048" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="2048" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="4096" kind="output" name="output_0"/>
+        </node>
+        <node id="CONV2D_BIAS_RELU_6" kind="actor">
+            <data key="graph_desc">Algo/conv2d_bias_add_relu.pi</data>
+            <port kind="cfg_input" name="depthOutput"/>
+            <port kind="cfg_input" name="depthInput"/>
+            <port kind="cfg_input" name="sizeKernelHeight"/>
+            <port kind="cfg_input" name="sizeKernelWidth"/>
+            <port kind="cfg_input" name="strideHeight"/>
+            <port kind="cfg_input" name="strideWidth"/>
+            <port kind="cfg_input" name="dilationHeight"/>
+            <port kind="cfg_input" name="dilationWidth"/>
+            <port kind="cfg_input" name="inputHeight"/>
+            <port kind="cfg_input" name="inputWidth"/>
+            <port kind="cfg_input" name="padTop"/>
+            <port kind="cfg_input" name="padLeft"/>
+            <port kind="cfg_input" name="padBottom"/>
+            <port kind="cfg_input" name="padRight"/>
+            <port kind="cfg_input" name="outputHeight"/>
+            <port kind="cfg_input" name="outputWidth"/>
+            <port kind="cfg_input" name="grain_ch"/>
+            <port annotation="NONE" expr="4096" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="4096" kind="input" name="input_3"/>
+            <port annotation="NONE" expr="36864" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="64" kind="input" name="input_2"/>
+            <port annotation="NONE" expr="4096" kind="output" name="output_0"/>
+        </node>
+        <node id="GLOBAL_AVGPOOL_0" kind="actor">
+            <data key="graph_desc">Code/include/oneDNN/R32_C10_G5_FUSED_P_actors.h</data>
+            <loop name="global_avgpool">
+                <param direction="IN" isConfig="true" name="depth" type="int"/>
+                <param direction="IN" isConfig="true" name="spatialSize" type="int"/>
+                <param direction="IN" isConfig="false" name="input_0" type="float"/>
+                <param direction="OUT" isConfig="false" name="output_0" type="float"/>
+            </loop>
+            <port kind="cfg_input" name="depth"/>
+            <port kind="cfg_input" name="spatialSize"/>
+            <port annotation="NONE" expr="4096" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="64" kind="output" name="output_0"/>
+        </node>
+        <node id="FLATTEN_0" kind="actor">
+            <data key="graph_desc">Code/include/oneDNN/R32_C10_G5_FUSED_P_actors.h</data>
+            <loop name="flatten">
+                <param direction="IN" isConfig="true" name="inputSize" type="int"/>
+                <param direction="IN" isConfig="true" name="outputSize" type="int"/>
+                <param direction="IN" isConfig="false" name="input_0" type="float"/>
+                <param direction="OUT" isConfig="false" name="output_0" type="float"/>
+            </loop>
+            <port kind="cfg_input" name="inputSize"/>
+            <port kind="cfg_input" name="outputSize"/>
+            <port annotation="NONE" expr="64" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="64" kind="output" name="output_0"/>
+        </node>
+        <node id="GEMM_SIGMOID_0" kind="actor">
+            <data key="graph_desc">Algo/gemm_sigmoid.pi</data>
+            <port kind="cfg_input" name="M"/>
+            <port kind="cfg_input" name="K"/>
+            <port kind="cfg_input" name="transA"/>
+            <port kind="cfg_input" name="alpha"/>
+            <port kind="cfg_input" name="N"/>
+            <port kind="cfg_input" name="transB"/>
+            <port kind="cfg_input" name="beta"/>
+            <port kind="cfg_input" name="sizeC"/>
+            <port kind="cfg_input" name="grain"/>
+            <port annotation="NONE" expr="64" kind="input" name="input_0"/>
+            <port annotation="NONE" expr="960" kind="input" name="input_1"/>
+            <port annotation="NONE" expr="15" kind="input" name="input_2"/>
+            <port annotation="NONE" expr="15" kind="output" name="output_0"/>
+        </node>
+        <node id="LOAD_INPUT_0" kind="actor">
+            <data key="graph_desc">Code/include/common/load_input.h</data>
+            <loop name="load_cifar_image">
+                <param direction="IN" isConfig="true" name="InputSize" type="int"/>
+                <param direction="OUT" isConfig="false" name="output" type="float"/>
+            </loop>
+            <port kind="cfg_input" name="InputSize"/>
+            <port annotation="NONE" expr="3072" kind="output" name="output"/>
+        </node>
+        <node id="SPLIT_WEIGHTS_0" kind="fork">
+            <port kind="cfg_input" name="sizeWeights"/>
+            <port annotation="NONE" expr="81519" kind="input" name="input"/>
+            <port annotation="NONE" expr="15" kind="output" name="weight_0_to_GEMM_SIGMOID_0"/>
+            <port annotation="NONE" expr="432" kind="output" name="weight_1_to_CONV2D_BIAS_RELU_0"/>
+            <port annotation="NONE" expr="16" kind="output" name="weight_2_to_CONV2D_BIAS_RELU_0"/>
+            <port annotation="NONE" expr="2304" kind="output" name="weight_3_to_CONV2D_BIAS_RELU_1"/>
+            <port annotation="NONE" expr="16" kind="output" name="weight_4_to_CONV2D_BIAS_RELU_1"/>
+            <port annotation="NONE" expr="2304" kind="output" name="weight_5_to_CONV2D_BIAS_RELU_2"/>
+            <port annotation="NONE" expr="16" kind="output" name="weight_6_to_CONV2D_BIAS_RELU_2"/>
+            <port annotation="NONE" expr="4608" kind="output" name="weight_7_to_CONV2D_BIAS_RELU_3"/>
+            <port annotation="NONE" expr="32" kind="output" name="weight_8_to_CONV2D_BIAS_RELU_3"/>
+            <port annotation="NONE" expr="9216" kind="output" name="weight_9_to_CONV2D_BIAS_RELU_4"/>
+            <port annotation="NONE" expr="32" kind="output" name="weight_10_to_CONV2D_BIAS_RELU_4"/>
+            <port annotation="NONE" expr="18432" kind="output" name="weight_11_to_CONV2D_BIAS_RELU_5"/>
+            <port annotation="NONE" expr="64" kind="output" name="weight_12_to_CONV2D_BIAS_RELU_5"/>
+            <port annotation="NONE" expr="36864" kind="output" name="weight_13_to_CONV2D_BIAS_RELU_6"/>
+            <port annotation="NONE" expr="64" kind="output" name="weight_14_to_CONV2D_BIAS_RELU_6"/>
+            <port annotation="NONE" expr="4096" kind="output" name="weight_15_to_CONCAT_0"/>
+            <port annotation="NONE" expr="2048" kind="output" name="weight_16_to_CONCAT_1"/>
+            <port annotation="NONE" expr="960" kind="output" name="weight_17_to_GEMM_SIGMOID_0"/>
+        </node>
+        <node id="LOAD_WEIGHTS_0" kind="actor">
+            <data key="graph_desc">Code/include/common/load_weights.h</data>
+            <loop name="loadWeights_p">
+                <param direction="IN" isConfig="true" name="offset" type="int"/>
+                <param direction="IN" isConfig="true" name="size" type="int"/>
+                <param direction="OUT" isConfig="false" name="output" type="float"/>
+            </loop>
+            <port kind="cfg_input" name="offset"/>
+            <port kind="cfg_input" name="size"/>
+            <port annotation="NONE" expr="81519" kind="output" name="output"/>
+        </node>
+        <node id="BROADCAST_0" kind="broadcast">
+            <port annotation="NONE" expr="16384" kind="input" name="input"/>
+            <port annotation="NONE" expr="16384" kind="output" name="output_0"/>
+            <port annotation="NONE" expr="16384" kind="output" name="output_1"/>
+        </node>
+        <node id="BROADCAST_1" kind="broadcast">
+            <port annotation="NONE" expr="16384" kind="input" name="input"/>
+            <port annotation="NONE" expr="16384" kind="output" name="output_0"/>
+            <port annotation="NONE" expr="16384" kind="output" name="output_1"/>
+        </node>
+        <node id="BROADCAST_2" kind="broadcast">
+            <port annotation="NONE" expr="8192" kind="input" name="input"/>
+            <port annotation="NONE" expr="8192" kind="output" name="output_0"/>
+            <port annotation="NONE" expr="8192" kind="output" name="output_1"/>
+        </node>
+        <node id="BroadcastInPut" kind="broadcast">
+            <port annotation="WRITE_ONLY" expr="3072" kind="input" name="Input"/>
+            <port annotation="READ_ONLY" expr="3072" kind="output" name="out1"/>
+            <port annotation="READ_ONLY" expr="3072" kind="output" name="out2"/>
+        </node>
+        <node id="backbone" kind="actor">
+            <data key="graph_desc">Algo/dy_R32_C10_G5_FUSED_B.pi</data>
+            <port annotation="NONE" expr="15" kind="input" name="keep_i"/>
+            <port annotation="NONE" expr="3072" kind="input" name="input"/>
+        </node>
+        <edge kind="fifo" source="CONV2D_BIAS_RELU_1" sourceport="output_0" target="CONV2D_BIAS_RELU_2" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="CONV2D_BIAS_RELU_3" sourceport="output_0" target="CONV2D_BIAS_RELU_4" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="AVGPOOL2D_0" sourceport="output_0" target="CONCAT_0" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="CONCAT_0" sourceport="output_0" target="CONV2D_BIAS_RELU_4" targetport="input_3" type="float"/>
+        <edge kind="fifo" source="CONV2D_BIAS_RELU_5" sourceport="output_0" target="CONV2D_BIAS_RELU_6" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="AVGPOOL2D_1" sourceport="output_0" target="CONCAT_1" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="CONCAT_1" sourceport="output_0" target="CONV2D_BIAS_RELU_6" targetport="input_3" type="float"/>
+        <edge kind="fifo" source="CONV2D_BIAS_RELU_6" sourceport="output_0" target="GLOBAL_AVGPOOL_0" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="GLOBAL_AVGPOOL_0" sourceport="output_0" target="FLATTEN_0" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="FLATTEN_0" sourceport="output_0" target="GEMM_SIGMOID_0" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_0_to_GEMM_SIGMOID_0" target="GEMM_SIGMOID_0" targetport="input_2" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_1_to_CONV2D_BIAS_RELU_0" target="CONV2D_BIAS_RELU_0" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_2_to_CONV2D_BIAS_RELU_0" target="CONV2D_BIAS_RELU_0" targetport="input_2" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_3_to_CONV2D_BIAS_RELU_1" target="CONV2D_BIAS_RELU_1" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_4_to_CONV2D_BIAS_RELU_1" target="CONV2D_BIAS_RELU_1" targetport="input_2" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_5_to_CONV2D_BIAS_RELU_2" target="CONV2D_BIAS_RELU_2" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_6_to_CONV2D_BIAS_RELU_2" target="CONV2D_BIAS_RELU_2" targetport="input_2" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_7_to_CONV2D_BIAS_RELU_3" target="CONV2D_BIAS_RELU_3" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_8_to_CONV2D_BIAS_RELU_3" target="CONV2D_BIAS_RELU_3" targetport="input_2" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_9_to_CONV2D_BIAS_RELU_4" target="CONV2D_BIAS_RELU_4" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_10_to_CONV2D_BIAS_RELU_4" target="CONV2D_BIAS_RELU_4" targetport="input_2" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_11_to_CONV2D_BIAS_RELU_5" target="CONV2D_BIAS_RELU_5" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_12_to_CONV2D_BIAS_RELU_5" target="CONV2D_BIAS_RELU_5" targetport="input_2" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_13_to_CONV2D_BIAS_RELU_6" target="CONV2D_BIAS_RELU_6" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_14_to_CONV2D_BIAS_RELU_6" target="CONV2D_BIAS_RELU_6" targetport="input_2" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_15_to_CONCAT_0" target="CONCAT_0" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_16_to_CONCAT_1" target="CONCAT_1" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="SPLIT_WEIGHTS_0" sourceport="weight_17_to_GEMM_SIGMOID_0" target="GEMM_SIGMOID_0" targetport="input_1" type="float"/>
+        <edge kind="fifo" source="LOAD_INPUT_0" sourceport="output" target="BroadcastInPut" targetport="Input" type="float"/>
+        <edge kind="fifo" source="LOAD_WEIGHTS_0" sourceport="output" target="SPLIT_WEIGHTS_0" targetport="input" type="float"/>
+        <edge kind="fifo" source="CONV2D_BIAS_RELU_0" sourceport="output_0" target="BROADCAST_0" targetport="input" type="float"/>
+        <edge kind="fifo" source="BROADCAST_0" sourceport="output_0" target="CONV2D_BIAS_RELU_1" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="BROADCAST_0" sourceport="output_1" target="CONV2D_BIAS_RELU_2" targetport="input_3" type="float"/>
+        <edge kind="fifo" source="CONV2D_BIAS_RELU_2" sourceport="output_0" target="BROADCAST_1" targetport="input" type="float"/>
+        <edge kind="fifo" source="BROADCAST_1" sourceport="output_0" target="CONV2D_BIAS_RELU_3" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="BROADCAST_1" sourceport="output_1" target="AVGPOOL2D_0" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="CONV2D_BIAS_RELU_4" sourceport="output_0" target="BROADCAST_2" targetport="input" type="float"/>
+        <edge kind="fifo" source="BROADCAST_2" sourceport="output_0" target="CONV2D_BIAS_RELU_5" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="BROADCAST_2" sourceport="output_1" target="AVGPOOL2D_1" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="BroadcastInPut" sourceport="out1" target="CONV2D_BIAS_RELU_0" targetport="input_0" type="float"/>
+        <edge kind="fifo" source="BroadcastInPut" sourceport="out2" target="backbone" targetport="input" type="float"/>
+        <edge kind="fifo" source="GEMM_SIGMOID_0" sourceport="output_0" target="backbone" targetport="keep_i" type="float"/>
+        <edge kind="dependency" source="depthOutput_16" target="CONV2D_BIAS_RELU_0" targetport="depthOutput"/>
+        <edge kind="dependency" source="depthInput_3" target="CONV2D_BIAS_RELU_0" targetport="depthInput"/>
+        <edge kind="dependency" source="sizeKernelHeight_3" target="CONV2D_BIAS_RELU_0" targetport="sizeKernelHeight"/>
+        <edge kind="dependency" source="sizeKernelWidth_3" target="CONV2D_BIAS_RELU_0" targetport="sizeKernelWidth"/>
+        <edge kind="dependency" source="strideHeight_1" target="CONV2D_BIAS_RELU_0" targetport="strideHeight"/>
+        <edge kind="dependency" source="strideWidth_1" target="CONV2D_BIAS_RELU_0" targetport="strideWidth"/>
+        <edge kind="dependency" source="dilationHeight_1" target="CONV2D_BIAS_RELU_0" targetport="dilationHeight"/>
+        <edge kind="dependency" source="dilationWidth_1" target="CONV2D_BIAS_RELU_0" targetport="dilationWidth"/>
+        <edge kind="dependency" source="inputHeight_32" target="CONV2D_BIAS_RELU_0" targetport="inputHeight"/>
+        <edge kind="dependency" source="inputWidth_32" target="CONV2D_BIAS_RELU_0" targetport="inputWidth"/>
+        <edge kind="dependency" source="padTop_1" target="CONV2D_BIAS_RELU_0" targetport="padTop"/>
+        <edge kind="dependency" source="padLeft_1" target="CONV2D_BIAS_RELU_0" targetport="padLeft"/>
+        <edge kind="dependency" source="padBottom_1" target="CONV2D_BIAS_RELU_0" targetport="padBottom"/>
+        <edge kind="dependency" source="padRight_1" target="CONV2D_BIAS_RELU_0" targetport="padRight"/>
+        <edge kind="dependency" source="outputHeight_32" target="CONV2D_BIAS_RELU_0" targetport="outputHeight"/>
+        <edge kind="dependency" source="outputWidth_32" target="CONV2D_BIAS_RELU_0" targetport="outputWidth"/>
+        <edge kind="dependency" source="grain_ch_16" target="CONV2D_BIAS_RELU_0" targetport="grain_ch"/>
+        <edge kind="dependency" source="depthOutput_16" target="CONV2D_BIAS_RELU_1" targetport="depthOutput"/>
+        <edge kind="dependency" source="depthInput_16" target="CONV2D_BIAS_RELU_1" targetport="depthInput"/>
+        <edge kind="dependency" source="sizeKernelHeight_3" target="CONV2D_BIAS_RELU_1" targetport="sizeKernelHeight"/>
+        <edge kind="dependency" source="sizeKernelWidth_3" target="CONV2D_BIAS_RELU_1" targetport="sizeKernelWidth"/>
+        <edge kind="dependency" source="strideHeight_1" target="CONV2D_BIAS_RELU_1" targetport="strideHeight"/>
+        <edge kind="dependency" source="strideWidth_1" target="CONV2D_BIAS_RELU_1" targetport="strideWidth"/>
+        <edge kind="dependency" source="dilationHeight_1" target="CONV2D_BIAS_RELU_1" targetport="dilationHeight"/>
+        <edge kind="dependency" source="dilationWidth_1" target="CONV2D_BIAS_RELU_1" targetport="dilationWidth"/>
+        <edge kind="dependency" source="inputHeight_32" target="CONV2D_BIAS_RELU_1" targetport="inputHeight"/>
+        <edge kind="dependency" source="inputWidth_32" target="CONV2D_BIAS_RELU_1" targetport="inputWidth"/>
+        <edge kind="dependency" source="padTop_1" target="CONV2D_BIAS_RELU_1" targetport="padTop"/>
+        <edge kind="dependency" source="padLeft_1" target="CONV2D_BIAS_RELU_1" targetport="padLeft"/>
+        <edge kind="dependency" source="padBottom_1" target="CONV2D_BIAS_RELU_1" targetport="padBottom"/>
+        <edge kind="dependency" source="padRight_1" target="CONV2D_BIAS_RELU_1" targetport="padRight"/>
+        <edge kind="dependency" source="outputHeight_32" target="CONV2D_BIAS_RELU_1" targetport="outputHeight"/>
+        <edge kind="dependency" source="outputWidth_32" target="CONV2D_BIAS_RELU_1" targetport="outputWidth"/>
+        <edge kind="dependency" source="grain_ch_16" target="CONV2D_BIAS_RELU_1" targetport="grain_ch"/>
+        <edge kind="dependency" source="depthOutput_16" target="CONV2D_BIAS_RELU_2" targetport="depthOutput"/>
+        <edge kind="dependency" source="depthInput_16" target="CONV2D_BIAS_RELU_2" targetport="depthInput"/>
+        <edge kind="dependency" source="sizeKernelHeight_3" target="CONV2D_BIAS_RELU_2" targetport="sizeKernelHeight"/>
+        <edge kind="dependency" source="sizeKernelWidth_3" target="CONV2D_BIAS_RELU_2" targetport="sizeKernelWidth"/>
+        <edge kind="dependency" source="strideHeight_1" target="CONV2D_BIAS_RELU_2" targetport="strideHeight"/>
+        <edge kind="dependency" source="strideWidth_1" target="CONV2D_BIAS_RELU_2" targetport="strideWidth"/>
+        <edge kind="dependency" source="dilationHeight_1" target="CONV2D_BIAS_RELU_2" targetport="dilationHeight"/>
+        <edge kind="dependency" source="dilationWidth_1" target="CONV2D_BIAS_RELU_2" targetport="dilationWidth"/>
+        <edge kind="dependency" source="inputHeight_32" target="CONV2D_BIAS_RELU_2" targetport="inputHeight"/>
+        <edge kind="dependency" source="inputWidth_32" target="CONV2D_BIAS_RELU_2" targetport="inputWidth"/>
+        <edge kind="dependency" source="padTop_1" target="CONV2D_BIAS_RELU_2" targetport="padTop"/>
+        <edge kind="dependency" source="padLeft_1" target="CONV2D_BIAS_RELU_2" targetport="padLeft"/>
+        <edge kind="dependency" source="padBottom_1" target="CONV2D_BIAS_RELU_2" targetport="padBottom"/>
+        <edge kind="dependency" source="padRight_1" target="CONV2D_BIAS_RELU_2" targetport="padRight"/>
+        <edge kind="dependency" source="outputHeight_32" target="CONV2D_BIAS_RELU_2" targetport="outputHeight"/>
+        <edge kind="dependency" source="outputWidth_32" target="CONV2D_BIAS_RELU_2" targetport="outputWidth"/>
+        <edge kind="dependency" source="grain_ch_16" target="CONV2D_BIAS_RELU_2" targetport="grain_ch"/>
+        <edge kind="dependency" source="depthOutput_32" target="CONV2D_BIAS_RELU_3" targetport="depthOutput"/>
+        <edge kind="dependency" source="depthInput_16" target="CONV2D_BIAS_RELU_3" targetport="depthInput"/>
+        <edge kind="dependency" source="sizeKernelHeight_3" target="CONV2D_BIAS_RELU_3" targetport="sizeKernelHeight"/>
+        <edge kind="dependency" source="sizeKernelWidth_3" target="CONV2D_BIAS_RELU_3" targetport="sizeKernelWidth"/>
+        <edge kind="dependency" source="strideHeight_2" target="CONV2D_BIAS_RELU_3" targetport="strideHeight"/>
+        <edge kind="dependency" source="strideWidth_2" target="CONV2D_BIAS_RELU_3" targetport="strideWidth"/>
+        <edge kind="dependency" source="dilationHeight_1" target="CONV2D_BIAS_RELU_3" targetport="dilationHeight"/>
+        <edge kind="dependency" source="dilationWidth_1" target="CONV2D_BIAS_RELU_3" targetport="dilationWidth"/>
+        <edge kind="dependency" source="inputHeight_32" target="CONV2D_BIAS_RELU_3" targetport="inputHeight"/>
+        <edge kind="dependency" source="inputWidth_32" target="CONV2D_BIAS_RELU_3" targetport="inputWidth"/>
+        <edge kind="dependency" source="padTop_1" target="CONV2D_BIAS_RELU_3" targetport="padTop"/>
+        <edge kind="dependency" source="padLeft_1" target="CONV2D_BIAS_RELU_3" targetport="padLeft"/>
+        <edge kind="dependency" source="padBottom_1" target="CONV2D_BIAS_RELU_3" targetport="padBottom"/>
+        <edge kind="dependency" source="padRight_1" target="CONV2D_BIAS_RELU_3" targetport="padRight"/>
+        <edge kind="dependency" source="outputHeight_16" target="CONV2D_BIAS_RELU_3" targetport="outputHeight"/>
+        <edge kind="dependency" source="outputWidth_16" target="CONV2D_BIAS_RELU_3" targetport="outputWidth"/>
+        <edge kind="dependency" source="grain_ch_32" target="CONV2D_BIAS_RELU_3" targetport="grain_ch"/>
+        <edge kind="dependency" source="depthInput_16" target="AVGPOOL2D_0" targetport="depthInput"/>
+        <edge kind="dependency" source="inputHeight_32" target="AVGPOOL2D_0" targetport="inputHeight"/>
+        <edge kind="dependency" source="inputWidth_32" target="AVGPOOL2D_0" targetport="inputWidth"/>
+        <edge kind="dependency" source="poolHeight_2" target="AVGPOOL2D_0" targetport="poolHeight"/>
+        <edge kind="dependency" source="poolWidth_2" target="AVGPOOL2D_0" targetport="poolWidth"/>
+        <edge kind="dependency" source="strideHeight_2" target="AVGPOOL2D_0" targetport="strideHeight"/>
+        <edge kind="dependency" source="strideWidth_2" target="AVGPOOL2D_0" targetport="strideWidth"/>
+        <edge kind="dependency" source="padTop_0" target="AVGPOOL2D_0" targetport="padTop"/>
+        <edge kind="dependency" source="padLeft_0" target="AVGPOOL2D_0" targetport="padLeft"/>
+        <edge kind="dependency" source="padBottom_0" target="AVGPOOL2D_0" targetport="padBottom"/>
+        <edge kind="dependency" source="padRight_0" target="AVGPOOL2D_0" targetport="padRight"/>
+        <edge kind="dependency" source="outputHeight_16" target="AVGPOOL2D_0" targetport="outputHeight"/>
+        <edge kind="dependency" source="outputWidth_16" target="AVGPOOL2D_0" targetport="outputWidth"/>
+        <edge kind="dependency" source="countIncludePad_1" target="AVGPOOL2D_0" targetport="countIncludePad"/>
+        <edge kind="dependency" source="grain_ch_16" target="AVGPOOL2D_0" targetport="grain_ch"/>
+        <edge kind="dependency" source="size1_4096" target="CONCAT_0" targetport="size1"/>
+        <edge kind="dependency" source="size2_4096" target="CONCAT_0" targetport="size2"/>
+        <edge kind="dependency" source="depthOutput_32" target="CONV2D_BIAS_RELU_4" targetport="depthOutput"/>
+        <edge kind="dependency" source="depthInput_32" target="CONV2D_BIAS_RELU_4" targetport="depthInput"/>
+        <edge kind="dependency" source="sizeKernelHeight_3" target="CONV2D_BIAS_RELU_4" targetport="sizeKernelHeight"/>
+        <edge kind="dependency" source="sizeKernelWidth_3" target="CONV2D_BIAS_RELU_4" targetport="sizeKernelWidth"/>
+        <edge kind="dependency" source="strideHeight_1" target="CONV2D_BIAS_RELU_4" targetport="strideHeight"/>
+        <edge kind="dependency" source="strideWidth_1" target="CONV2D_BIAS_RELU_4" targetport="strideWidth"/>
+        <edge kind="dependency" source="dilationHeight_1" target="CONV2D_BIAS_RELU_4" targetport="dilationHeight"/>
+        <edge kind="dependency" source="dilationWidth_1" target="CONV2D_BIAS_RELU_4" targetport="dilationWidth"/>
+        <edge kind="dependency" source="inputHeight_16" target="CONV2D_BIAS_RELU_4" targetport="inputHeight"/>
+        <edge kind="dependency" source="inputWidth_16" target="CONV2D_BIAS_RELU_4" targetport="inputWidth"/>
+        <edge kind="dependency" source="padTop_1" target="CONV2D_BIAS_RELU_4" targetport="padTop"/>
+        <edge kind="dependency" source="padLeft_1" target="CONV2D_BIAS_RELU_4" targetport="padLeft"/>
+        <edge kind="dependency" source="padBottom_1" target="CONV2D_BIAS_RELU_4" targetport="padBottom"/>
+        <edge kind="dependency" source="padRight_1" target="CONV2D_BIAS_RELU_4" targetport="padRight"/>
+        <edge kind="dependency" source="outputHeight_16" target="CONV2D_BIAS_RELU_4" targetport="outputHeight"/>
+        <edge kind="dependency" source="outputWidth_16" target="CONV2D_BIAS_RELU_4" targetport="outputWidth"/>
+        <edge kind="dependency" source="grain_ch_32" target="CONV2D_BIAS_RELU_4" targetport="grain_ch"/>
+        <edge kind="dependency" source="depthOutput_64" target="CONV2D_BIAS_RELU_5" targetport="depthOutput"/>
+        <edge kind="dependency" source="depthInput_32" target="CONV2D_BIAS_RELU_5" targetport="depthInput"/>
+        <edge kind="dependency" source="sizeKernelHeight_3" target="CONV2D_BIAS_RELU_5" targetport="sizeKernelHeight"/>
+        <edge kind="dependency" source="sizeKernelWidth_3" target="CONV2D_BIAS_RELU_5" targetport="sizeKernelWidth"/>
+        <edge kind="dependency" source="strideHeight_2" target="CONV2D_BIAS_RELU_5" targetport="strideHeight"/>
+        <edge kind="dependency" source="strideWidth_2" target="CONV2D_BIAS_RELU_5" targetport="strideWidth"/>
+        <edge kind="dependency" source="dilationHeight_1" target="CONV2D_BIAS_RELU_5" targetport="dilationHeight"/>
+        <edge kind="dependency" source="dilationWidth_1" target="CONV2D_BIAS_RELU_5" targetport="dilationWidth"/>
+        <edge kind="dependency" source="inputHeight_16" target="CONV2D_BIAS_RELU_5" targetport="inputHeight"/>
+        <edge kind="dependency" source="inputWidth_16" target="CONV2D_BIAS_RELU_5" targetport="inputWidth"/>
+        <edge kind="dependency" source="padTop_1" target="CONV2D_BIAS_RELU_5" targetport="padTop"/>
+        <edge kind="dependency" source="padLeft_1" target="CONV2D_BIAS_RELU_5" targetport="padLeft"/>
+        <edge kind="dependency" source="padBottom_1" target="CONV2D_BIAS_RELU_5" targetport="padBottom"/>
+        <edge kind="dependency" source="padRight_1" target="CONV2D_BIAS_RELU_5" targetport="padRight"/>
+        <edge kind="dependency" source="outputHeight_8" target="CONV2D_BIAS_RELU_5" targetport="outputHeight"/>
+        <edge kind="dependency" source="outputWidth_8" target="CONV2D_BIAS_RELU_5" targetport="outputWidth"/>
+        <edge kind="dependency" source="grain_ch_64" target="CONV2D_BIAS_RELU_5" targetport="grain_ch"/>
+        <edge kind="dependency" source="depthInput_32" target="AVGPOOL2D_1" targetport="depthInput"/>
+        <edge kind="dependency" source="inputHeight_16" target="AVGPOOL2D_1" targetport="inputHeight"/>
+        <edge kind="dependency" source="inputWidth_16" target="AVGPOOL2D_1" targetport="inputWidth"/>
+        <edge kind="dependency" source="poolHeight_2" target="AVGPOOL2D_1" targetport="poolHeight"/>
+        <edge kind="dependency" source="poolWidth_2" target="AVGPOOL2D_1" targetport="poolWidth"/>
+        <edge kind="dependency" source="strideHeight_2" target="AVGPOOL2D_1" targetport="strideHeight"/>
+        <edge kind="dependency" source="strideWidth_2" target="AVGPOOL2D_1" targetport="strideWidth"/>
+        <edge kind="dependency" source="padTop_0" target="AVGPOOL2D_1" targetport="padTop"/>
+        <edge kind="dependency" source="padLeft_0" target="AVGPOOL2D_1" targetport="padLeft"/>
+        <edge kind="dependency" source="padBottom_0" target="AVGPOOL2D_1" targetport="padBottom"/>
+        <edge kind="dependency" source="padRight_0" target="AVGPOOL2D_1" targetport="padRight"/>
+        <edge kind="dependency" source="outputHeight_8" target="AVGPOOL2D_1" targetport="outputHeight"/>
+        <edge kind="dependency" source="outputWidth_8" target="AVGPOOL2D_1" targetport="outputWidth"/>
+        <edge kind="dependency" source="countIncludePad_1" target="AVGPOOL2D_1" targetport="countIncludePad"/>
+        <edge kind="dependency" source="grain_ch_32" target="AVGPOOL2D_1" targetport="grain_ch"/>
+        <edge kind="dependency" source="size1_2048" target="CONCAT_1" targetport="size1"/>
+        <edge kind="dependency" source="size2_2048" target="CONCAT_1" targetport="size2"/>
+        <edge kind="dependency" source="depthOutput_64" target="CONV2D_BIAS_RELU_6" targetport="depthOutput"/>
+        <edge kind="dependency" source="depthInput_64" target="CONV2D_BIAS_RELU_6" targetport="depthInput"/>
+        <edge kind="dependency" source="sizeKernelHeight_3" target="CONV2D_BIAS_RELU_6" targetport="sizeKernelHeight"/>
+        <edge kind="dependency" source="sizeKernelWidth_3" target="CONV2D_BIAS_RELU_6" targetport="sizeKernelWidth"/>
+        <edge kind="dependency" source="strideHeight_1" target="CONV2D_BIAS_RELU_6" targetport="strideHeight"/>
+        <edge kind="dependency" source="strideWidth_1" target="CONV2D_BIAS_RELU_6" targetport="strideWidth"/>
+        <edge kind="dependency" source="dilationHeight_1" target="CONV2D_BIAS_RELU_6" targetport="dilationHeight"/>
+        <edge kind="dependency" source="dilationWidth_1" target="CONV2D_BIAS_RELU_6" targetport="dilationWidth"/>
+        <edge kind="dependency" source="inputHeight_8" target="CONV2D_BIAS_RELU_6" targetport="inputHeight"/>
+        <edge kind="dependency" source="inputWidth_8" target="CONV2D_BIAS_RELU_6" targetport="inputWidth"/>
+        <edge kind="dependency" source="padTop_1" target="CONV2D_BIAS_RELU_6" targetport="padTop"/>
+        <edge kind="dependency" source="padLeft_1" target="CONV2D_BIAS_RELU_6" targetport="padLeft"/>
+        <edge kind="dependency" source="padBottom_1" target="CONV2D_BIAS_RELU_6" targetport="padBottom"/>
+        <edge kind="dependency" source="padRight_1" target="CONV2D_BIAS_RELU_6" targetport="padRight"/>
+        <edge kind="dependency" source="outputHeight_8" target="CONV2D_BIAS_RELU_6" targetport="outputHeight"/>
+        <edge kind="dependency" source="outputWidth_8" target="CONV2D_BIAS_RELU_6" targetport="outputWidth"/>
+        <edge kind="dependency" source="grain_ch_64" target="CONV2D_BIAS_RELU_6" targetport="grain_ch"/>
+        <edge kind="dependency" source="depth_64" target="GLOBAL_AVGPOOL_0" targetport="depth"/>
+        <edge kind="dependency" source="spatialSize_64" target="GLOBAL_AVGPOOL_0" targetport="spatialSize"/>
+        <edge kind="dependency" source="inputSize_64" target="FLATTEN_0" targetport="inputSize"/>
+        <edge kind="dependency" source="outputSize_64" target="FLATTEN_0" targetport="outputSize"/>
+        <edge kind="dependency" source="M_1" target="GEMM_SIGMOID_0" targetport="M"/>
+        <edge kind="dependency" source="K_64" target="GEMM_SIGMOID_0" targetport="K"/>
+        <edge kind="dependency" source="transA_0" target="GEMM_SIGMOID_0" targetport="transA"/>
+        <edge kind="dependency" source="alpha_1" target="GEMM_SIGMOID_0" targetport="alpha"/>
+        <edge kind="dependency" source="N_15" target="GEMM_SIGMOID_0" targetport="N"/>
+        <edge kind="dependency" source="transB_0" target="GEMM_SIGMOID_0" targetport="transB"/>
+        <edge kind="dependency" source="beta_1" target="GEMM_SIGMOID_0" targetport="beta"/>
+        <edge kind="dependency" source="sizeC_15" target="GEMM_SIGMOID_0" targetport="sizeC"/>
+        <edge kind="dependency" source="grain_1" target="GEMM_SIGMOID_0" targetport="grain"/>
+        <edge kind="dependency" source="InputSize_3072" target="LOAD_INPUT_0" targetport="InputSize"/>
+        <edge kind="dependency" source="sizeWeights_FLOAT_81519" target="SPLIT_WEIGHTS_0" targetport="sizeWeights"/>
+        <edge kind="dependency" source="offset_0" target="LOAD_WEIGHTS_0" targetport="offset"/>
+        <edge kind="dependency" source="size_326076" target="LOAD_WEIGHTS_0" targetport="size"/>
+        <edge kind="dependency" source="TargetParallelism" target="grain_ch_16"/>
+        <edge kind="dependency" source="TargetParallelism" target="grain_ch_32"/>
+        <edge kind="dependency" source="TargetParallelism" target="grain_ch_64"/>
+        <edge kind="dependency" source="TargetParallelism" target="grain_1"/>
+    </graph>
+</graphml>

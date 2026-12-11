@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+    <graph edgedefault="directed">
+        <data key="name">maxpool2d</data>
+        <node id="depthInput" kind="cfg_in_iface" />
+        <node id="inputHeight" kind="cfg_in_iface" />
+        <node id="inputWidth" kind="cfg_in_iface" />
+        <node id="poolHeight" kind="cfg_in_iface" />
+        <node id="poolWidth" kind="cfg_in_iface" />
+        <node id="strideHeight" kind="cfg_in_iface" />
+        <node id="strideWidth" kind="cfg_in_iface" />
+        <node id="padTop" kind="cfg_in_iface" />
+        <node id="padLeft" kind="cfg_in_iface" />
+        <node id="padBottom" kind="cfg_in_iface" />
+        <node id="padRight" kind="cfg_in_iface" />
+        <node id="outputHeight" kind="cfg_in_iface" />
+        <node id="outputWidth" kind="cfg_in_iface" />
+        <node id="countIncludePad" kind="cfg_in_iface" />
+        <node id="grain_ch" kind="cfg_in_iface" />
+        <node id="input_0" kind="src">
+            <port annotation="NONE" expr="depthInput * inputHeight * inputWidth" kind="output" name="input_0" />
+        </node>
+        <node id="output_0" kind="snk">
+            <port annotation="NONE" expr="depthInput * outputHeight * outputWidth" kind="input" name="output_0" />
+        </node>
+        <node id="maxpool2d" kind="actor">
+            <data key="graph_desc">/Code/include/oneDNN/R101_ImgNet_FUSED_STATIC_actors.h</data>
+            <loop name="maxpool2d">
+                <param direction="IN" isConfig="true" name="depthInput" type="int" />
+                <param direction="IN" isConfig="true" name="inputHeight" type="int" />
+                <param direction="IN" isConfig="true" name="inputWidth" type="int" />
+                <param direction="IN" isConfig="true" name="poolHeight" type="int" />
+                <param direction="IN" isConfig="true" name="poolWidth" type="int" />
+                <param direction="IN" isConfig="true" name="strideHeight" type="int" />
+                <param direction="IN" isConfig="true" name="strideWidth" type="int" />
+                <param direction="IN" isConfig="true" name="padTop" type="int" />
+                <param direction="IN" isConfig="true" name="padLeft" type="int" />
+                <param direction="IN" isConfig="true" name="padBottom" type="int" />
+                <param direction="IN" isConfig="true" name="padRight" type="int" />
+                <param direction="IN" isConfig="true" name="outputHeight" type="int" />
+                <param direction="IN" isConfig="true" name="outputWidth" type="int" />
+                <param direction="IN" isConfig="true" name="countIncludePad" type="int" />
+                <param direction="IN" isConfig="true" name="grain_ch" type="int" />
+                <param direction="IN" isConfig="false" name="input_0" type="float" />
+                <param direction="OUT" isConfig="false" name="output_0" type="float" />
+            </loop>
+            <port kind="cfg_input" name="depthInput" />
+            <port kind="cfg_input" name="inputHeight" />
+            <port kind="cfg_input" name="inputWidth" />
+            <port kind="cfg_input" name="poolHeight" />
+            <port kind="cfg_input" name="poolWidth" />
+            <port kind="cfg_input" name="strideHeight" />
+            <port kind="cfg_input" name="strideWidth" />
+            <port kind="cfg_input" name="padTop" />
+            <port kind="cfg_input" name="padLeft" />
+            <port kind="cfg_input" name="padBottom" />
+            <port kind="cfg_input" name="padRight" />
+            <port kind="cfg_input" name="outputHeight" />
+            <port kind="cfg_input" name="outputWidth" />
+            <port kind="cfg_input" name="countIncludePad" />
+            <port kind="cfg_input" name="grain_ch" />
+            <port annotation="NONE" expr="grain_ch * inputHeight * inputWidth" kind="input" name="input_0" />
+            <port annotation="NONE" expr="grain_ch * outputHeight * outputWidth" kind="output" name="output_0" />
+        </node>
+        <edge kind="fifo" type="float" source="input_0" sourceport="input_0" target="maxpool2d" targetport="input_0" />
+        <edge kind="fifo" type="float" source="maxpool2d" sourceport="output_0" target="output_0" targetport="output_0" />
+        <edge kind="dependency" source="depthInput" target="maxpool2d" targetport="depthInput" />
+        <edge kind="dependency" source="depthInput" target="input_0" />
+        <edge kind="dependency" source="depthInput" target="output_0" />
+        <edge kind="dependency" source="inputHeight" target="maxpool2d" targetport="inputHeight" />
+        <edge kind="dependency" source="inputHeight" target="input_0" />
+        <edge kind="dependency" source="inputWidth" target="maxpool2d" targetport="inputWidth" />
+        <edge kind="dependency" source="inputWidth" target="input_0" />
+        <edge kind="dependency" source="poolHeight" target="maxpool2d" targetport="poolHeight" />
+        <edge kind="dependency" source="poolWidth" target="maxpool2d" targetport="poolWidth" />
+        <edge kind="dependency" source="strideHeight" target="maxpool2d" targetport="strideHeight" />
+        <edge kind="dependency" source="strideWidth" target="maxpool2d" targetport="strideWidth" />
+        <edge kind="dependency" source="padTop" target="maxpool2d" targetport="padTop" />
+        <edge kind="dependency" source="padLeft" target="maxpool2d" targetport="padLeft" />
+        <edge kind="dependency" source="padBottom" target="maxpool2d" targetport="padBottom" />
+        <edge kind="dependency" source="padRight" target="maxpool2d" targetport="padRight" />
+        <edge kind="dependency" source="outputHeight" target="maxpool2d" targetport="outputHeight" />
+        <edge kind="dependency" source="outputHeight" target="output_0" />
+        <edge kind="dependency" source="outputWidth" target="maxpool2d" targetport="outputWidth" />
+        <edge kind="dependency" source="outputWidth" target="output_0" />
+        <edge kind="dependency" source="countIncludePad" target="maxpool2d" targetport="countIncludePad" />
+        <edge kind="dependency" source="grain_ch" target="maxpool2d" targetport="grain_ch" />
+        <edge kind="dependency" source="grain_ch" target="input_0" />
+        <edge kind="dependency" source="grain_ch" target="output_0" />
+    </graph>
+</graphml>

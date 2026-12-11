@@ -57,9 +57,18 @@ git clone <this repository> dropblock-pisdf && cd dropblock-pisdf
 Code/tools/get_weights.sh            # downloads the 15 weight files (394 MB) into Code/dat/fused/ and checks their SHA-256
 ```
 
-The weights are not in the git repository: `get_weights.sh` downloads `dropblock_fused_weights.tar.gz` from
-the address given in `$WEIGHTS_URL` (or as first argument), unpacks it and verifies each file against
-`Code/dat/fused/SHA256SUMS`.
+The weights are not in the git repository: they are attached to the
+[release 1.0](https://github.com/Abdel-w/pisdf-spider2-dropblock/releases/tag/1.0) of this repository as
+`dropblock_fused_weights.tar.gz` (383 MB). `get_weights.sh` downloads it, unpacks it into `Code/dat/fused/` and verifies each
+file against `Code/dat/fused/SHA256SUMS`.
+
+To do it by hand instead:
+
+```bash
+curl -fL -O https://github.com/Abdel-w/pisdf-spider2-dropblock/releases/download/1.0/dropblock_fused_weights.tar.gz
+tar -xzf dropblock_fused_weights.tar.gz -C Code/dat/fused
+(cd Code/dat/fused && sha256sum -c SHA256SUMS)
+```
 
 ## 3. Install PREESM and Spider2
 

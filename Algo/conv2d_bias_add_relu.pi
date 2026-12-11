@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+    <graph edgedefault="directed">
+        <data key="name">conv2d_bias_add_relu</data>
+        <node id="depthOutput" kind="cfg_in_iface" />
+        <node id="depthInput" kind="cfg_in_iface" />
+        <node id="sizeKernelHeight" kind="cfg_in_iface" />
+        <node id="sizeKernelWidth" kind="cfg_in_iface" />
+        <node id="strideHeight" kind="cfg_in_iface" />
+        <node id="strideWidth" kind="cfg_in_iface" />
+        <node id="dilationHeight" kind="cfg_in_iface" />
+        <node id="dilationWidth" kind="cfg_in_iface" />
+        <node id="inputHeight" kind="cfg_in_iface" />
+        <node id="inputWidth" kind="cfg_in_iface" />
+        <node id="padTop" kind="cfg_in_iface" />
+        <node id="padLeft" kind="cfg_in_iface" />
+        <node id="padBottom" kind="cfg_in_iface" />
+        <node id="padRight" kind="cfg_in_iface" />
+        <node id="outputHeight" kind="cfg_in_iface" />
+        <node id="outputWidth" kind="cfg_in_iface" />
+        <node id="grain_ch" kind="cfg_in_iface" />
+        <node id="input_0" kind="src">
+            <port annotation="NONE" expr="depthInput * inputHeight * inputWidth" kind="output" name="input_0" />
+        </node>
+        <node id="input_3" kind="src">
+            <port annotation="NONE" expr="depthOutput * outputHeight * outputWidth" kind="output" name="input_3" />
+        </node>
+        <node id="input_1" kind="src">
+            <port annotation="NONE" expr="depthOutput * depthInput * sizeKernelHeight * sizeKernelWidth" kind="output" name="input_1" />
+        </node>
+        <node id="input_2" kind="src">
+            <port annotation="NONE" expr="depthOutput" kind="output" name="input_2" />
+        </node>
+        <node id="output_0" kind="snk">
+            <port annotation="NONE" expr="depthOutput * outputHeight * outputWidth" kind="input" name="output_0" />
+        </node>
+        <node id="conv2d_bias_add_relu" kind="actor">
+            <data key="graph_desc">/Code/include/oneDNN/R32_C10_FUSED_STATIC_actors.h</data>
+            <loop name="conv2d_bias_add_relu">
+                <param direction="IN" isConfig="true" name="depthOutput" type="int" />
+                <param direction="IN" isConfig="true" name="depthInput" type="int" />
+                <param direction="IN" isConfig="true" name="sizeKernelHeight" type="int" />
+                <param direction="IN" isConfig="true" name="sizeKernelWidth" type="int" />
+                <param direction="IN" isConfig="true" name="strideHeight" type="int" />
+                <param direction="IN" isConfig="true" name="strideWidth" type="int" />
+                <param direction="IN" isConfig="true" name="dilationHeight" type="int" />
+                <param direction="IN" isConfig="true" name="dilationWidth" type="int" />
+                <param direction="IN" isConfig="true" name="inputHeight" type="int" />
+                <param direction="IN" isConfig="true" name="inputWidth" type="int" />
+                <param direction="IN" isConfig="true" name="padTop" type="int" />
+                <param direction="IN" isConfig="true" name="padLeft" type="int" />
+                <param direction="IN" isConfig="true" name="padBottom" type="int" />
+                <param direction="IN" isConfig="true" name="padRight" type="int" />
+                <param direction="IN" isConfig="true" name="outputHeight" type="int" />
+                <param direction="IN" isConfig="true" name="outputWidth" type="int" />
+                <param direction="IN" isConfig="true" name="grain_ch" type="int" />
+                <param direction="IN" isConfig="false" name="input_0" type="float" />
+                <param direction="IN" isConfig="false" name="input_3" type="float" />
+                <param direction="IN" isConfig="false" name="input_1" type="float" />
+                <param direction="IN" isConfig="false" name="input_2" type="float" />
+                <param direction="OUT" isConfig="false" name="output_0" type="float" />
+            </loop>
+            <port kind="cfg_input" name="depthOutput" />
+            <port kind="cfg_input" name="depthInput" />
+            <port kind="cfg_input" name="sizeKernelHeight" />
+            <port kind="cfg_input" name="sizeKernelWidth" />
+            <port kind="cfg_input" name="strideHeight" />
+            <port kind="cfg_input" name="strideWidth" />
+            <port kind="cfg_input" name="dilationHeight" />
+            <port kind="cfg_input" name="dilationWidth" />
+            <port kind="cfg_input" name="inputHeight" />
+            <port kind="cfg_input" name="inputWidth" />
+            <port kind="cfg_input" name="padTop" />
+            <port kind="cfg_input" name="padLeft" />
+            <port kind="cfg_input" name="padBottom" />
+            <port kind="cfg_input" name="padRight" />
+            <port kind="cfg_input" name="outputHeight" />
+            <port kind="cfg_input" name="outputWidth" />
+            <port kind="cfg_input" name="grain_ch" />
+            <port annotation="NONE" expr="depthInput * inputHeight * inputWidth" kind="input" name="input_0" />
+            <port annotation="NONE" expr="grain_ch * outputHeight * outputWidth" kind="input" name="input_3" />
+            <port annotation="NONE" expr="grain_ch * depthInput * sizeKernelHeight * sizeKernelWidth" kind="input" name="input_1" />
+            <port annotation="NONE" expr="grain_ch" kind="input" name="input_2" />
+            <port annotation="NONE" expr="grain_ch * outputHeight * outputWidth" kind="output" name="output_0" />
+        </node>
+        <edge kind="fifo" type="float" source="input_0" sourceport="input_0" target="conv2d_bias_add_relu" targetport="input_0" />
+        <edge kind="fifo" type="float" source="input_3" sourceport="input_3" target="conv2d_bias_add_relu" targetport="input_3" />
+        <edge kind="fifo" type="float" source="input_1" sourceport="input_1" target="conv2d_bias_add_relu" targetport="input_1" />
+        <edge kind="fifo" type="float" source="input_2" sourceport="input_2" target="conv2d_bias_add_relu" targetport="input_2" />
+        <edge kind="fifo" type="float" source="conv2d_bias_add_relu" sourceport="output_0" target="output_0" targetport="output_0" />
+        <edge kind="dependency" source="depthOutput" target="conv2d_bias_add_relu" targetport="depthOutput" />
+        <edge kind="dependency" source="depthOutput" target="input_3" />
+        <edge kind="dependency" source="depthOutput" target="input_1" />
+        <edge kind="dependency" source="depthOutput" target="input_2" />
+        <edge kind="dependency" source="depthOutput" target="output_0" />
+        <edge kind="dependency" source="depthInput" target="conv2d_bias_add_relu" targetport="depthInput" />
+        <edge kind="dependency" source="depthInput" target="input_0" />
+        <edge kind="dependency" source="depthInput" target="input_1" />
+        <edge kind="dependency" source="sizeKernelHeight" target="conv2d_bias_add_relu" targetport="sizeKernelHeight" />
+        <edge kind="dependency" source="sizeKernelHeight" target="input_1" />
+        <edge kind="dependency" source="sizeKernelWidth" target="conv2d_bias_add_relu" targetport="sizeKernelWidth" />
+        <edge kind="dependency" source="sizeKernelWidth" target="input_1" />
+        <edge kind="dependency" source="strideHeight" target="conv2d_bias_add_relu" targetport="strideHeight" />
+        <edge kind="dependency" source="strideWidth" target="conv2d_bias_add_relu" targetport="strideWidth" />
+        <edge kind="dependency" source="dilationHeight" target="conv2d_bias_add_relu" targetport="dilationHeight" />
+        <edge kind="dependency" source="dilationWidth" target="conv2d_bias_add_relu" targetport="dilationWidth" />
+        <edge kind="dependency" source="inputHeight" target="conv2d_bias_add_relu" targetport="inputHeight" />
+        <edge kind="dependency" source="inputHeight" target="input_0" />
+        <edge kind="dependency" source="inputWidth" target="conv2d_bias_add_relu" targetport="inputWidth" />
+        <edge kind="dependency" source="inputWidth" target="input_0" />
+        <edge kind="dependency" source="padTop" target="conv2d_bias_add_relu" targetport="padTop" />
+        <edge kind="dependency" source="padLeft" target="conv2d_bias_add_relu" targetport="padLeft" />
+        <edge kind="dependency" source="padBottom" target="conv2d_bias_add_relu" targetport="padBottom" />
+        <edge kind="dependency" source="padRight" target="conv2d_bias_add_relu" targetport="padRight" />
+        <edge kind="dependency" source="outputHeight" target="conv2d_bias_add_relu" targetport="outputHeight" />
+        <edge kind="dependency" source="outputHeight" target="input_3" />
+        <edge kind="dependency" source="outputHeight" target="output_0" />
+        <edge kind="dependency" source="outputWidth" target="conv2d_bias_add_relu" targetport="outputWidth" />
+        <edge kind="dependency" source="outputWidth" target="input_3" />
+        <edge kind="dependency" source="outputWidth" target="output_0" />
+        <edge kind="dependency" source="grain_ch" target="conv2d_bias_add_relu" targetport="grain_ch" />
+        <edge kind="dependency" source="grain_ch" target="input_3" />
+        <edge kind="dependency" source="grain_ch" target="input_1" />
+        <edge kind="dependency" source="grain_ch" target="input_2" />
+        <edge kind="dependency" source="grain_ch" target="output_0" />
+    </graph>
+</graphml>

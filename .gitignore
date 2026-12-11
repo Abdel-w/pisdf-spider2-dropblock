@@ -1,0 +1,23 @@
+# Model weights (downloaded with Code/tools/get_weights.sh, checksums in Code/dat/fused/SHA256SUMS)
+Code/dat/fused/*.bin
+
+# Datasets (downloaded / built with Code/tools/get_cifar.sh and make_imagenet_val.py)
+Code/dat/test_batch.bin
+Code/dat/test.bin
+Code/dat/imagenet_val.bin
+
+# PREESM output and the sources it is turned into
+Code/generated/*
+!Code/generated/.gitkeep
+
+# Build and run output
+build/
+work/
+trace-dump.csv
+*.so
+__pycache__/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

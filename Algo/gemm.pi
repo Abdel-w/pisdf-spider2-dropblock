@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+    <graph edgedefault="directed">
+        <data key="name">gemm</data>
+        <node id="M" kind="cfg_in_iface" />
+        <node id="K" kind="cfg_in_iface" />
+        <node id="transA" kind="cfg_in_iface" />
+        <node id="alpha" kind="cfg_in_iface" />
+        <node id="N" kind="cfg_in_iface" />
+        <node id="transB" kind="cfg_in_iface" />
+        <node id="beta" kind="cfg_in_iface" />
+        <node id="sizeC" kind="cfg_in_iface" />
+        <node id="grain" kind="cfg_in_iface" />
+        <node id="input_0" kind="src">
+            <port annotation="NONE" expr="M * K" kind="output" name="input_0" />
+        </node>
+        <node id="input_1" kind="src">
+            <port annotation="NONE" expr="K * N" kind="output" name="input_1" />
+        </node>
+        <node id="input_2" kind="src">
+            <port annotation="NONE" expr="sizeC" kind="output" name="input_2" />
+        </node>
+        <node id="output_0" kind="snk">
+            <port annotation="NONE" expr="M * N" kind="input" name="output_0" />
+        </node>
+        <node id="gemm" kind="actor">
+            <data key="graph_desc">/Code/include/oneDNN/R32_C10_FUSED_STATIC_actors.h</data>
+            <loop name="gemm">
+                <param direction="IN" isConfig="true" name="M" type="int" />
+                <param direction="IN" isConfig="true" name="K" type="int" />
+                <param direction="IN" isConfig="true" name="transA" type="int" />
+                <param direction="IN" isConfig="true" name="alpha" type="int" />
+                <param direction="IN" isConfig="true" name="N" type="int" />
+                <param direction="IN" isConfig="true" name="transB" type="int" />
+                <param direction="IN" isConfig="true" name="beta" type="int" />
+                <param direction="IN" isConfig="true" name="sizeC" type="int" />
+                <param direction="IN" isConfig="true" name="grain" type="int" />
+                <param direction="IN" isConfig="false" name="input_0" type="float" />
+                <param direction="IN" isConfig="false" name="input_1" type="float" />
+                <param direction="IN" isConfig="false" name="input_2" type="float" />
+                <param direction="OUT" isConfig="false" name="output_0" type="float" />
+            </loop>
+            <port kind="cfg_input" name="M" />
+            <port kind="cfg_input" name="K" />
+            <port kind="cfg_input" name="transA" />
+            <port kind="cfg_input" name="alpha" />
+            <port kind="cfg_input" name="N" />
+            <port kind="cfg_input" name="transB" />
+            <port kind="cfg_input" name="beta" />
+            <port kind="cfg_input" name="sizeC" />
+            <port kind="cfg_input" name="grain" />
+            <port annotation="NONE" expr="grain * K" kind="input" name="input_0" />
+            <port annotation="NONE" expr="K * N" kind="input" name="input_1" />
+            <port annotation="NONE" expr="sizeC" kind="input" name="input_2" />
+            <port annotation="NONE" expr="grain * N" kind="output" name="output_0" />
+        </node>
+        <edge kind="fifo" type="float" source="input_0" sourceport="input_0" target="gemm" targetport="input_0" />
+        <edge kind="fifo" type="float" source="input_1" sourceport="input_1" target="gemm" targetport="input_1" />
+        <edge kind="fifo" type="float" source="input_2" sourceport="input_2" target="gemm" targetport="input_2" />
+        <edge kind="fifo" type="float" source="gemm" sourceport="output_0" target="output_0" targetport="output_0" />
+        <edge kind="dependency" source="M" target="gemm" targetport="M" />
+        <edge kind="dependency" source="M" target="input_0" />
+        <edge kind="dependency" source="M" target="output_0" />
+        <edge kind="dependency" source="K" target="gemm" targetport="K" />
+        <edge kind="dependency" source="K" target="input_0" />
+        <edge kind="dependency" source="K" target="input_1" />
+        <edge kind="dependency" source="transA" target="gemm" targetport="transA" />
+        <edge kind="dependency" source="alpha" target="gemm" targetport="alpha" />
+        <edge kind="dependency" source="N" target="gemm" targetport="N" />
+        <edge kind="dependency" source="N" target="input_1" />
+        <edge kind="dependency" source="N" target="output_0" />
+        <edge kind="dependency" source="transB" target="gemm" targetport="transB" />
+        <edge kind="dependency" source="beta" target="gemm" targetport="beta" />
+        <edge kind="dependency" source="sizeC" target="gemm" targetport="sizeC" />
+        <edge kind="dependency" source="sizeC" target="input_2" />
+        <edge kind="dependency" source="grain" target="gemm" targetport="grain" />
+        <edge kind="dependency" source="grain" target="input_0" />
+        <edge kind="dependency" source="grain" target="output_0" />
+    </graph>
+</graphml>
